@@ -1,12 +1,227 @@
 <!DOCTYPE html>
-<html>
+<html lang="en-GB">
 <head>
-<title>Page Title</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>2008 Formula 1 Aerodynamics</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 850px;
+            margin: 24px auto;
+            padding: 0 16px;
+            line-height: 1.6;
+            color: #202830;
+        }
+
+        h1, h2, h3 {
+            color: #17344d;
+        }
+
+        a {
+            color: #075583;
+        }
+
+        img, video {
+            max-width: 100%;
+            height: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        caption {
+            text-align: left;
+            font-weight: bold;
+        }
+
+        th, td {
+            border: 1px solid #aab4bd;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #eef3f6;
+        }
+    </style>
 </head>
 <body>
+<header>
+    <img src="WebBanner.png" alt="University of Surrey">
 
-<h1>My First Heading</h1>
-<p>My first paragraph.</p>
+    <h1>ENG0018 Computer Laboratory 2026/27</h1>
+    <p>Student URN: 7006464</p>
+
+    <hr>
+
+    <h2>A review of the most aggressive era of aero: the 2008 Formula 1 season</h2>
+</header>
+
+<nav id="contents">
+    <h2>Contents</h2>
+    <ul>
+        <li><a href="#abstract">Abstract</a></li>
+        <li><a href="#introduction">Introduction</a></li>
+        <li><a href="#analysis">Aerodynamic analysis</a></li>
+        <li><a href="#comparison">Comparison of 2008 configurations</a></li>
+        <li><a href="#conclusion">Conclusion</a></li>
+        <li><a href="#references">References</a></li>
+        <li><a href="#presentation">Recorded presentation</a></li>
+    </ul>
+</nav>
+
+<hr>
+<main>
+    <section id="abstract">
+        <h2>Abstract</h2>
+        <p>[Summarise the question, the 2008 examples you examined and your main conclusion.]</p>
+    </section>
+
+    <article id="article-text">
+        <section id="introduction">
+            <h2>Introduction</h2>
+            <p>[Introduce the feature of 2008 Formula 1 aerodynamics you are investigating. End with the question your article will answer.]</p>
+        </section>
+
+        <section id="analysis">
+            <h2>Aerodynamic analysis</h2>
+
+            <p>[Explain downforce and drag in terms a fellow foundation-year student can follow. Cite your source here: <a href="#ref1">(Surname, year)</a>.]</p>
+
+            <p>[Introduce an equation from your draft, define its symbols and explain what it helps you understand about the car.]</p>
+
+            <p>[Choose one aerodynamic component. Explain how it changes the airflow and why that matters to another part of the car. Support the explanation with a source: <a href="#ref2">(Surname, year)</a>.]</p>
+        </section>
+
+        <section id="comparison">
+            <h2>Comparison of 2008 configurations</h2>
+
+            <p>[Introduce two documented examples from the 2008 season. Explain why comparing them helps answer your question.]</p>
+
+            <table>
+                <caption>Table 1. [Give the comparison a specific title.]</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">2008 car or configuration</th>
+                        <th scope="col">Aerodynamic feature</th>
+                        <th scope="col">Engineering trade-off</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>[First example]</td>
+                        <td>[Documented feature]</td>
+                        <td>[Benefit and associated cost] <a href="#ref3">(Surname, year)</a></td>
+                    </tr>
+                    <tr>
+                        <td>[Second example]</td>
+                        <td>[Documented feature]</td>
+                        <td>[Benefit and associated cost] <a href="#ref4">(Surname, year)</a></td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <p>[Refer to Table 1 directly. Explain what the comparison shows, why a team might accept the trade-off, and what the available evidence allows you to conclude.]</p>
+        </section>
+
+        <section id="conclusion">
+            <h2>Conclusion</h2>
+            <p>[Answer your opening question using the examples you analysed. State the main engineering insight you want the reader to remember.]</p>
+        </section>
+    </article>
+
+    <p id="word-count"></p>
+        <section id="references">
+        <h2>References</h2>
+
+        <ul>
+            <li id="ref1">
+                [Full Harvard reference for source 1].
+                <a href="SOURCE-1-URL">View source</a>
+            </li>
+
+            <li id="ref2">
+                [Full Harvard reference for source 2].
+                <a href="SOURCE-2-URL">View source</a>
+            </li>
+
+            <li id="ref3">
+                [Full Harvard reference for source 3].
+                <a href="SOURCE-3-URL">View source</a>
+            </li>
+
+            <li id="ref4">
+                [Full Harvard reference for source 4].
+                <a href="SOURCE-4-URL">View source</a>
+            </li>
+        </ul>
+    </section>
+        <section id="presentation">
+        <h2>Recorded presentation</h2>
+
+        <video controls preload="metadata" width="800">
+            <source src="presentation.mp4" type="video/mp4">
+            Your browser does not support embedded video.
+        </video>
+
+        <p><a href="presentation.mp4">Open the presentation video</a></p>
+    </section>
+</main>
+<footer>
+    <hr>
+
+    <p id="last-updated">Loading last modified time...</p>
+    <button type="button" onclick="showLastUpdated()">
+        Verify Last Modified Time
+    </button>
+
+    <p><a href="#contents">Back to contents</a></p>
+</footer>
+
+<script>
+    function showWordCount() {
+        const article = document.getElementById("article-text");
+        const text = article.innerText.trim();
+        const words = text.match(/\S+/g) || [];
+
+        document.getElementById("word-count").textContent =
+            "Article word count: " + words.length;
+    }
+
+    showWordCount();
+</script>
+<script>
+    async function showLastUpdated() {
+        const display = document.getElementById("last-updated");
+        const url = "https://api.github.com/repos/fepsfy7006464/FY7006464/commits?per_page=1";
+
+        display.textContent = "Checking GitHub...";
+
+        try {
+            const response = await fetch(url, { cache: "no-store" });
+
+            if (!response.ok) {
+                throw new Error("GitHub could not return the latest commit.");
+            }
+
+            const commits = await response.json();
+            const date = new Date(commits[0].commit.committer.date);
+
+            display.textContent = "Last Modified Time: " +
+                date.toLocaleString("en-GB", { timeZone: "Europe/London" }) +
+                " (UK time)";
+        } catch (error) {
+            display.textContent =
+                "Could not verify the last modified time. Please try again.";
+        }
+    }
+
+    showLastUpdated();
+</script>
 
 </body>
 </html>
